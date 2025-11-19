@@ -132,45 +132,6 @@ The script will train the model and print:
 
 | Metric        | Value                                   |
 | ------------- | --------------------------------------- |
-| Test Accuracy | ~0.93 – 0.98 (depending on random seed) |
+| Test Accuracy | ~0.93 – 1.0 (depending on random seed) |
 
-The model consistently achieves **over 90% accuracy**, satisfying homework requirements.
-
----
-
-## 📁 **6. File Structure**
-
-```
-HW2/
-│── main.py          # Main program with MLP model, training, testing
-│── README.md        # This document
-│── HW2_report.pdf   # Homework report (if included)
-```
-
----
-
-## 🧠 **7. Key Learning Outcomes**
-
-Through this assignment, we learned:
-
-* How to preprocess data for neural networks
-* How to build neural network models in PyTorch
-* How to implement a training loop manually
-* How to evaluate classification performance
-* Importance of normalization and correct tensor data types
-
----
-
-## 📧 **8. Contact**
-
-If there are any questions regarding this assignment, feel free to contact the course instructor or TA.
-
----
-
-如果你需要，我也可以：
-
-✅ 幫你把完整程式碼加入 README
-✅ 幫你做 Loss vs Epoch 的折線圖
-✅ 幫你寫 HW2 報告（PDF 格式）
-
-只要告訴我即可！
+The model consistently achieves **over 90% accuracy**.
