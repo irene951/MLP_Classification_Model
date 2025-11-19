@@ -2,7 +2,7 @@
 
 ---
 
-## 📚 **1. Introduction**
+## **1. Introduction**
 
 This project implements a **two-layer Multilayer Perceptron (MLP)** to classify the Iris dataset using **PyTorch**.
 The tasks include:
@@ -17,7 +17,7 @@ Instead, all neural network and training logic are implemented manually using Py
 
 ---
 
-## 📊 **2. Dataset Description**
+## **2. Dataset Description**
 
 The Iris dataset contains **150 flower samples**, each with **4 numerical features**:
 
@@ -34,7 +34,7 @@ The target labels represent 3 classes:
 
 ---
 
-## ⚙️ **3. Methodology**
+## **3. Methodology**
 
 ### **3.1 Data Preprocessing**
 
@@ -107,7 +107,7 @@ The final testing accuracy meets the homework requirement (> 0.9).
 
 ---
 
-## ▶️ **4. How to Run**
+## **4. How to Run**
 
 ### **Step 1 — Install Dependencies**
 
@@ -128,7 +128,7 @@ The script will train the model and print:
 
 ---
 
-## 📈 **5. Results**
+## **5. Results**
 
 | Metric        | Value                                   |
 | ------------- | --------------------------------------- |
